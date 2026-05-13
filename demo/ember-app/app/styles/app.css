@@ -1,0 +1,75 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: transparent;
+  color: #eee;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.demo-layout {
+  display: flex;
+  height: 100dvh;
+}
+
+/* The map container — transparent so the native MapView shows through on device */
+.map-container {
+  flex: 1;
+  background: transparent;
+}
+
+.demo-controls {
+  width: 260px;
+  flex-shrink: 0;
+  background: #16213e;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border-left: 1px solid #0f3460;
+}
+
+.demo-controls h2 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #e94560;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.demo-controls h3 {
+  font-size: 11px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+section { display: flex; flex-direction: column; gap: 6px; }
+
+button {
+  background: #0f3460;
+  color: #eee;
+  border: 1px solid #e94560;
+  border-radius: 4px;
+  padding: 7px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+button:hover:not(:disabled) { background: #e94560; }
+button:disabled { opacity: 0.4; cursor: default; }
+
+.log {
+  list-style: none;
+  font-size: 11px;
+  font-family: monospace;
+  color: #aaa;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.log li { border-bottom: 1px solid #0f3460; padding-bottom: 3px; }

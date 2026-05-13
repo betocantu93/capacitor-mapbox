@@ -1,0 +1,66 @@
+{
+  "name": "capacitor-mapbox",
+  "version": "0.1.0",
+  "description": "Capacitor plugin wrapping Mapbox Maps SDK for iOS, Android, and Web",
+  "main": "dist/plugin.cjs.js",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "unpkg": "dist/plugin.js",
+  "files": [
+    "android/src/main/",
+    "android/build.gradle",
+    "dist/",
+    "ios/Plugin/",
+    "CapacitorMapbox.podspec"
+  ],
+  "author": "Beto Cantu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/betocantu93/capacitor-mapbox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/betocantu93/capacitor-mapbox/issues"
+  },
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "mapbox",
+    "maps",
+    "native"
+  ],
+  "scripts": {
+    "build": "npm run clean && tsc && rollup -c rollup.config.mjs",
+    "build:watch": "rollup -c rollup.config.mjs --watch",
+    "clean": "rimraf ./dist",
+    "lint": "eslint . --ext ts",
+    "fmt": "prettier --write --trailing-comma all \"src/**/*.ts\"",
+    "verify": "npm run lint && npm run build"
+  },
+  "dependencies": {
+    "mapbox-gl": "^3.0.0"
+  },
+  "peerDependencies": {
+    "@capacitor/core": ">=6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/core": "^6.0.0",
+    "@rollup/plugin-commonjs": "^29.0.2",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "rimraf": "^5.0.0",
+    "rollup": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  }
+}

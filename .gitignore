@@ -1,0 +1,25 @@
+node_modules/
+dist/
+*.js.map
+.DS_Store
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# iOS
+ios/Pods/
+ios/*.xcworkspace
+
+# Android
+android/.gradle/
+android/build/
+android/local.properties
+
+# Demo
+demo/ember-app/node_modules/
+demo/ember-app/dist/
+demo/ember-app/tmp/
+demo/ember-app/ios/
+demo/ember-app/android/
